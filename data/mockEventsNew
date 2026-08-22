@@ -1,0 +1,738 @@
+{
+    "company": {
+        "name": "Setel",
+        "industry": "Fintech / Fuel Payment Services",
+        "parentCompany": "PETRONAS",
+        "headquarters": "Bangsar South, Kuala Lumpur, Malaysia",
+        "estimatedWorkforceMalaysia": "500-630",
+        "dataType": "Fictional demonstration data",
+        "purpose": "Demonstration dataset for HR organisational structure, employee movement, role history and reporting-line management"
+    },
+    "departments": [
+        {
+            "id": "d1",
+            "name": "Product & Experience"
+        },
+        {
+            "id": "d2",
+            "name": "Payments & Wallet"
+        },
+        {
+            "id": "d3",
+            "name": "Engineering & Technology"
+        },
+        {
+            "id": "d4",
+            "name": "Merchant Operations"
+        },
+        {
+            "id": "d5",
+            "name": "Customer Experience"
+        },
+        {
+            "id": "d6",
+            "name": "Rewards & Loyalty"
+        },
+        {
+            "id": "d7",
+            "name": "SmartPay"
+        },
+        {
+            "id": "d8",
+            "name": "Data & Analytics"
+        },
+        {
+            "id": "d9",
+            "name": "Risk, Compliance & Trust"
+        },
+        {
+            "id": "d10",
+            "name": "People & Culture"
+        }
+    ],
+    "roles": [
+        {
+            "id": "r1",
+            "title": "Head of Product & Experience",
+            "departmentId": "d1"
+        },
+        {
+            "id": "r2",
+            "title": "Head of Payments & Wallet",
+            "departmentId": "d2"
+        },
+        {
+            "id": "r3",
+            "title": "Product Manager — Setel Wallet",
+            "departmentId": "d2"
+        },
+        {
+            "id": "r4",
+            "title": "Product Designer — Setel Wallet",
+            "departmentId": "d1"
+        },
+        {
+            "id": "r5",
+            "title": "Merchant Operations Lead",
+            "departmentId": "d4"
+        },
+        {
+            "id": "r6",
+            "title": "Customer Experience Researcher",
+            "departmentId": "d5"
+        },
+        {
+            "id": "r7",
+            "title": "Mesra Rewards Product Lead",
+            "departmentId": "d6"
+        },
+        {
+            "id": "r8",
+            "title": "PETRONAS SmartPay Product Lead",
+            "departmentId": "d7"
+        },
+        {
+            "id": "r9",
+            "title": "Frontend Engineer — Setel App",
+            "departmentId": "d3"
+        },
+        {
+            "id": "r10",
+            "title": "Backend Engineer — Payments",
+            "departmentId": "d3"
+        },
+        {
+            "id": "r11",
+            "title": "Data Analyst — Customer Insights",
+            "departmentId": "d8"
+        },
+        {
+            "id": "r12",
+            "title": "Risk & Fraud Analyst",
+            "departmentId": "d9"
+        },
+        {
+            "id": "r13",
+            "title": "Product Design Operations Lead",
+            "departmentId": "d1"
+        },
+        {
+            "id": "r14",
+            "title": "People Operations Partner",
+            "departmentId": "d10"
+        },
+        {
+            "id": "r15",
+            "title": "Software Engineering Manager — Payments",
+            "departmentId": "d3"
+        },
+        {
+            "id": "r16",
+            "title": "Senior Product Manager — Merchant Experience",
+            "departmentId": "d4"
+        },
+        {
+            "id": "r17",
+            "title": "Machine Learning Engineer — Risk",
+            "departmentId": "d8"
+        },
+        {
+            "id": "r18",
+            "title": "Customer Support Operations Manager",
+            "departmentId": "d5"
+        },
+        {
+            "id": "r19",
+            "title": "Senior Frontend Engineer — Setel App",
+            "departmentId": "d3"
+        },
+        {
+            "id": "r20",
+            "title": "People & Culture Manager",
+            "departmentId": "d10"
+        }
+    ],
+    "people": [
+        {
+            "id": "p_sarah",
+            "name": "Sarah Chen",
+            "initials": "SC"
+        },
+        {
+            "id": "p_jordan",
+            "name": "Jordan Lee",
+            "initials": "JL"
+        },
+        {
+            "id": "p_alex",
+            "name": "Alex Tan",
+            "initials": "AT"
+        },
+        {
+            "id": "p_daniel",
+            "name": "Daniel Wong",
+            "initials": "DW"
+        },
+        {
+            "id": "p_mei",
+            "name": "Mei Lin",
+            "initials": "ML"
+        },
+        {
+            "id": "p_hafiz",
+            "name": "Hafiz Rahman",
+            "initials": "HR"
+        },
+        {
+            "id": "p_priya",
+            "name": "Priya Nair",
+            "initials": "PN"
+        },
+        {
+            "id": "p_aisha",
+            "name": "Aisha Rahman",
+            "initials": "AR"
+        },
+        {
+            "id": "p_amir",
+            "name": "Amir Hakim",
+            "initials": "AH"
+        },
+        {
+            "id": "p_nadia",
+            "name": "Nadia Farah",
+            "initials": "NF"
+        },
+        {
+            "id": "p_ryan",
+            "name": "Ryan Lim",
+            "initials": "RL"
+        },
+        {
+            "id": "p_siti",
+            "name": "Siti Aisyah",
+            "initials": "SA"
+        },
+        {
+            "id": "p_kavin",
+            "name": "Kavin Raj",
+            "initials": "KR"
+        },
+        {
+            "id": "p_emma",
+            "name": "Emma Wong",
+            "initials": "EW"
+        },
+        {
+            "id": "p_faris",
+            "name": "Faris Zulkifli",
+            "initials": "FZ"
+        },
+        {
+            "id": "p_yasmin",
+            "name": "Yasmin Abdullah",
+            "initials": "YA"
+        },
+        {
+            "id": "p_adrian",
+            "name": "Adrian Koh",
+            "initials": "AK"
+        },
+        {
+            "id": "p_nurin",
+            "name": "Nurin Izzati",
+            "initials": "NI"
+        },
+        {
+            "id": "p_darren",
+            "name": "Darren Tan",
+            "initials": "DT"
+        },
+        {
+            "id": "p_hannah",
+            "name": "Hannah Wong",
+            "initials": "HW"
+        },
+        {
+            "id": "p_izzat",
+            "name": "Izzat Rahman",
+            "initials": "IR"
+        },
+        {
+            "id": "p_chloe",
+            "name": "Chloe Lim",
+            "initials": "CL"
+        },
+        {
+            "id": "p_amelia",
+            "name": "Amelia Tan",
+            "initials": "AM"
+        }
+    ],
+    "timelineEvents": [
+        {
+            "eventId": "e001",
+            "timestamp": "2023-01-15",
+            "type": "INITIAL_STATE",
+            "roleId": "r1",
+            "occupantId": "p_jordan",
+            "reportsToRoleId": null
+        },
+        {
+            "eventId": "e002",
+            "timestamp": "2023-01-15",
+            "type": "INITIAL_STATE",
+            "roleId": "r2",
+            "occupantId": "p_sarah",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e003",
+            "timestamp": "2023-01-15",
+            "type": "INITIAL_STATE",
+            "roleId": "r5",
+            "occupantId": "p_alex",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e004",
+            "timestamp": "2023-01-15",
+            "type": "INITIAL_STATE",
+            "roleId": "r14",
+            "occupantId": "p_nadia",
+            "reportsToRoleId": null
+        },
+        {
+            "eventId": "e005",
+            "timestamp": "2023-02-06",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r3",
+            "occupantId": "p_daniel",
+            "reportsToRoleId": "r2"
+        },
+        {
+            "eventId": "e006",
+            "timestamp": "2023-03-20",
+            "type": "ROLE_CREATED",
+            "roleId": "r4",
+            "occupantId": null,
+            "reportsToRoleId": "r3"
+        },
+        {
+            "eventId": "e007",
+            "timestamp": "2023-04-03",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r4",
+            "occupantId": "p_mei",
+            "reportsToRoleId": "r3"
+        },
+        {
+            "eventId": "e008",
+            "timestamp": "2023-05-08",
+            "type": "ROLE_CREATED",
+            "roleId": "r15",
+            "occupantId": "p_ryan",
+            "reportsToRoleId": null
+        },
+        {
+            "eventId": "e009",
+            "timestamp": "2023-06-05",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r9",
+            "occupantId": "p_hafiz",
+            "reportsToRoleId": "r15"
+        },
+        {
+            "eventId": "e010",
+            "timestamp": "2023-08-14",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r6",
+            "occupantId": "p_priya",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e011",
+            "timestamp": "2023-10-02",
+            "type": "ROLE_CREATED",
+            "roleId": "r7",
+            "occupantId": null,
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e012",
+            "timestamp": "2023-10-16",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r7",
+            "occupantId": "p_siti",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e013",
+            "timestamp": "2023-11-13",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r10",
+            "occupantId": "p_kavin",
+            "reportsToRoleId": "r15"
+        },
+        {
+            "eventId": "e014",
+            "timestamp": "2024-01-08",
+            "type": "ROLE_CREATED",
+            "roleId": "r8",
+            "occupantId": null,
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e015",
+            "timestamp": "2024-01-22",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r8",
+            "occupantId": "p_aisha",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e016",
+            "timestamp": "2024-02-19",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r11",
+            "occupantId": "p_emma",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e017",
+            "timestamp": "2024-04-15",
+            "type": "PERSON_PROMOTION",
+            "roleId": "r3",
+            "occupantId": "p_daniel",
+            "reportsToRoleId": "r2"
+        },
+        {
+            "eventId": "e018",
+            "timestamp": "2024-05-06",
+            "type": "ROLE_CREATED",
+            "roleId": "r12",
+            "occupantId": null,
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e019",
+            "timestamp": "2024-05-20",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r12",
+            "occupantId": "p_faris",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e020",
+            "timestamp": "2024-06-03",
+            "type": "EMPLOYEE_LEFT",
+            "roleId": "r6",
+            "occupantId": "p_priya",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e021",
+            "timestamp": "2024-06-03",
+            "type": "ROLE_VACATED",
+            "roleId": "r6",
+            "occupantId": null,
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e022",
+            "timestamp": "2024-07-01",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r6",
+            "occupantId": "p_yasmin",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e023",
+            "timestamp": "2024-08-19",
+            "type": "ROLE_CREATED",
+            "roleId": "r16",
+            "occupantId": null,
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e024",
+            "timestamp": "2024-08-19",
+            "type": "ROLE_REDESIGNATION",
+            "roleId": "r5",
+            "occupantId": "p_alex",
+            "reportsToRoleId": "r16"
+        },
+        {
+            "eventId": "e025",
+            "timestamp": "2024-08-19",
+            "type": "PERSON_TRANSFERRED",
+            "roleId": "r16",
+            "occupantId": "p_alex",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e026",
+            "timestamp": "2024-10-07",
+            "type": "ROLE_CREATED",
+            "roleId": "r13",
+            "occupantId": null,
+            "reportsToRoleId": "r4"
+        },
+        {
+            "eventId": "e027",
+            "timestamp": "2024-10-21",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r13",
+            "occupantId": "p_chloe",
+            "reportsToRoleId": "r4"
+        },
+        {
+            "eventId": "e028",
+            "timestamp": "2024-11-18",
+            "type": "PERSON_PROMOTION",
+            "roleId": "r9",
+            "occupantId": "p_hafiz",
+            "reportsToRoleId": "r15"
+        },
+        {
+            "eventId": "e029",
+            "timestamp": "2025-01-13",
+            "type": "ROLE_CREATED",
+            "roleId": "r17",
+            "occupantId": null,
+            "reportsToRoleId": "r12"
+        },
+        {
+            "eventId": "e030",
+            "timestamp": "2025-01-27",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r17",
+            "occupantId": "p_izzat",
+            "reportsToRoleId": "r12"
+        },
+        {
+            "eventId": "e031",
+            "timestamp": "2025-02-03",
+            "type": "ROLE_CREATED",
+            "roleId": "r18",
+            "occupantId": null,
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e032",
+            "timestamp": "2025-02-17",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r18",
+            "occupantId": "p_hannah",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e033",
+            "timestamp": "2025-03-17",
+            "type": "EMPLOYEE_LEFT",
+            "roleId": "r10",
+            "occupantId": "p_kavin",
+            "reportsToRoleId": "r15"
+        },
+        {
+            "eventId": "e034",
+            "timestamp": "2025-03-17",
+            "type": "ROLE_VACATED",
+            "roleId": "r10",
+            "occupantId": null,
+            "reportsToRoleId": "r15"
+        },
+        {
+            "eventId": "e035",
+            "timestamp": "2025-04-07",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r10",
+            "occupantId": "p_adrian",
+            "reportsToRoleId": "r15"
+        },
+        {
+            "eventId": "e036",
+            "timestamp": "2025-05-12",
+            "type": "PERSON_PROMOTION",
+            "roleId": "r7",
+            "occupantId": "p_siti",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e037",
+            "timestamp": "2025-06-02",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r12",
+            "occupantId": "p_nurin",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e038",
+            "timestamp": "2025-07-14",
+            "type": "EMPLOYEE_LEFT",
+            "roleId": "r13",
+            "occupantId": "p_chloe",
+            "reportsToRoleId": "r4"
+        },
+        {
+            "eventId": "e039",
+            "timestamp": "2025-07-14",
+            "type": "ROLE_VACATED",
+            "roleId": "r13",
+            "occupantId": null,
+            "reportsToRoleId": "r4"
+        },
+        {
+            "eventId": "e040",
+            "timestamp": "2025-08-04",
+            "type": "REPORTING_LINE_CHANGED",
+            "roleId": "r17",
+            "occupantId": "p_izzat",
+            "reportsToRoleId": "r12"
+        },
+        {
+            "eventId": "e041",
+            "timestamp": "2025-09-15",
+            "type": "EMPLOYEE_LEFT",
+            "roleId": "r8",
+            "occupantId": "p_aisha",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e042",
+            "timestamp": "2025-09-15",
+            "type": "ROLE_VACATED",
+            "roleId": "r8",
+            "occupantId": null,
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e043",
+            "timestamp": "2025-10-06",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r8",
+            "occupantId": "p_darren",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e044",
+            "timestamp": "2025-11-03",
+            "type": "ROLE_REDESIGNATION",
+            "roleId": "r4",
+            "occupantId": "p_mei",
+            "reportsToRoleId": "r3"
+        },
+        {
+            "eventId": "e045",
+            "timestamp": "2025-11-17",
+            "type": "PERSON_PROMOTION",
+            "roleId": "r15",
+            "occupantId": "p_ryan",
+            "reportsToRoleId": null
+        },
+        {
+            "eventId": "e046",
+            "timestamp": "2026-01-05",
+            "type": "ROLE_CREATED",
+            "roleId": "r19",
+            "occupantId": null,
+            "reportsToRoleId": "r15"
+        },
+        {
+            "eventId": "e047",
+            "timestamp": "2026-01-19",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r19",
+            "occupantId": "p_amelia",
+            "reportsToRoleId": "r15"
+        },
+        {
+            "eventId": "e048",
+            "timestamp": "2026-02-09",
+            "type": "ROLE_CREATED",
+            "roleId": "r20",
+            "occupantId": null,
+            "reportsToRoleId": null
+        },
+        {
+            "eventId": "e049",
+            "timestamp": "2026-02-23",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r20",
+            "occupantId": "p_amir",
+            "reportsToRoleId": null
+        },
+        {
+            "eventId": "e050",
+            "timestamp": "2026-03-16",
+            "type": "EMPLOYEE_LEFT",
+            "roleId": "r18",
+            "occupantId": "p_hannah",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e051",
+            "timestamp": "2026-03-16",
+            "type": "ROLE_VACATED",
+            "roleId": "r18",
+            "occupantId": null,
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e052",
+            "timestamp": "2026-04-06",
+            "type": "ROLE_REMOVED",
+            "roleId": "r18",
+            "occupantId": null,
+            "reportsToRoleId": null
+        },
+        {
+            "eventId": "e053",
+            "timestamp": "2026-05-04",
+            "type": "REPORTING_LINE_CHANGED",
+            "roleId": "r11",
+            "occupantId": "p_emma",
+            "reportsToRoleId": "r17"
+        },
+        {
+            "eventId": "e054",
+            "timestamp": "2026-05-18",
+            "type": "PERSON_PROMOTION",
+            "roleId": "r12",
+            "occupantId": "p_faris",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e055",
+            "timestamp": "2026-06-08",
+            "type": "ROLE_CREATED",
+            "roleId": "r13",
+            "occupantId": null,
+            "reportsToRoleId": "r4"
+        },
+        {
+            "eventId": "e056",
+            "timestamp": "2026-06-22",
+            "type": "EMPLOYEE_JOINED",
+            "roleId": "r13",
+            "occupantId": "p_chloe",
+            "reportsToRoleId": "r4"
+        },
+        {
+            "eventId": "e057",
+            "timestamp": "2026-07-06",
+            "type": "REPORTING_LINE_CHANGED",
+            "roleId": "r13",
+            "occupantId": "p_chloe",
+            "reportsToRoleId": "r1"
+        },
+        {
+            "eventId": "e058",
+            "timestamp": "2026-08-03",
+            "type": "ROLE_REDESIGNATION",
+            "roleId": "r19",
+            "occupantId": "p_amelia",
+            "reportsToRoleId": "r15"
+        }
+    ]
+}

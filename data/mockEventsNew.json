@@ -1,0 +1,720 @@
+{
+  "company": {
+    "name": "Setel",
+    "industry": "Fintech / Fuel Payment & Retail Ecosystem",
+    "parentCompany": "PETRONAS",
+    "headquarters": "Bangsar South, Kuala Lumpur, Malaysia",
+    "estimatedWorkforceMalaysia": "500-630",
+    "dataType": "Executive Organization & Talent Journey Ledger",
+    "purpose": "Accurate 5-department hierarchical tree structure with historical delta tracking"
+  },
+  "departments": [
+    {
+      "id": "d1",
+      "name": "Executive & Leadership"
+    },
+    {
+      "id": "d2",
+      "name": "Product & Design"
+    },
+    {
+      "id": "d3",
+      "name": "Engineering & Technology"
+    },
+    {
+      "id": "d4",
+      "name": "Payments & Platform"
+    },
+    {
+      "id": "d5",
+      "name": "Merchant & Operations"
+    }
+  ],
+  "roles": [
+    {
+      "id": "r1",
+      "title": "President & Chief Executive Officer",
+      "departmentId": "d1"
+    },
+    {
+      "id": "r2",
+      "title": "Vice President & Chief Operating Officer",
+      "departmentId": "d1"
+    },
+    {
+      "id": "r3",
+      "title": "Head of Product & Design",
+      "departmentId": "d2"
+    },
+    {
+      "id": "r4",
+      "title": "Office & People Operations Manager",
+      "departmentId": "d1"
+    },
+    {
+      "id": "r5",
+      "title": "Director of Technology & Systems",
+      "departmentId": "d3"
+    },
+    {
+      "id": "r6",
+      "title": "Director of Payments & Platform",
+      "departmentId": "d4"
+    },
+    {
+      "id": "r7",
+      "title": "Director of Merchant & Operations",
+      "departmentId": "d5"
+    },
+    {
+      "id": "r8",
+      "title": "Lead Product Designer",
+      "departmentId": "d2"
+    },
+    {
+      "id": "r9",
+      "title": "Concept & Brand Designer",
+      "departmentId": "d2"
+    },
+    {
+      "id": "r10",
+      "title": "Senior UI/UX Designer",
+      "departmentId": "d2"
+    },
+    {
+      "id": "r11",
+      "title": "Design Systems Specialist",
+      "departmentId": "d2"
+    },
+    {
+      "id": "r12",
+      "title": "Associate Product Designer",
+      "departmentId": "d2"
+    },
+    {
+      "id": "r13",
+      "title": "Visual & Creative Designer",
+      "departmentId": "d2"
+    },
+    {
+      "id": "r14",
+      "title": "Executive Assistant to Leadership",
+      "departmentId": "d1"
+    },
+    {
+      "id": "r15",
+      "title": "Workplace Operations Associate",
+      "departmentId": "d1"
+    },
+    {
+      "id": "r16",
+      "title": "Principal Software Architect",
+      "departmentId": "d3"
+    },
+    {
+      "id": "r17",
+      "title": "IT & Infrastructure Manager",
+      "departmentId": "d3"
+    },
+    {
+      "id": "r18",
+      "title": "Senior Backend Engineer",
+      "departmentId": "d3"
+    },
+    {
+      "id": "r19",
+      "title": "Fullstack Platform Developer",
+      "departmentId": "d3"
+    },
+    {
+      "id": "r20",
+      "title": "Technical Documentation Lead",
+      "departmentId": "d3"
+    },
+    {
+      "id": "r21",
+      "title": "Mobile Platform Engineer",
+      "departmentId": "d3"
+    },
+    {
+      "id": "r22",
+      "title": "Senior Payments Solution Architect",
+      "departmentId": "d4"
+    },
+    {
+      "id": "r23",
+      "title": "Fintech Integration Engineer",
+      "departmentId": "d4"
+    },
+    {
+      "id": "r24",
+      "title": "Payment Operations Lead",
+      "departmentId": "d4"
+    },
+    {
+      "id": "r25",
+      "title": "Settlement & Reconciliation Specialist",
+      "departmentId": "d4"
+    },
+    {
+      "id": "r26",
+      "title": "Associate Solutions Specialist",
+      "departmentId": "d4"
+    },
+    {
+      "id": "r27",
+      "title": "Wallet Platform Engineer",
+      "departmentId": "d4"
+    },
+    {
+      "id": "r28",
+      "title": "Merchant Acquisition Lead",
+      "departmentId": "d5"
+    },
+    {
+      "id": "r29",
+      "title": "Partner Operations Specialist",
+      "departmentId": "d5"
+    },
+    {
+      "id": "r30",
+      "title": "Field Operations Coordinator",
+      "departmentId": "d5"
+    }
+  ],
+  "people": [
+    {
+      "id": "p1",
+      "name": "Brett McQuail",
+      "initials": "BM",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=BrettMcQuail"
+    },
+    {
+      "id": "p2",
+      "name": "Jeffrey Buson",
+      "initials": "JB",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=JeffreyBuson"
+    },
+    {
+      "id": "p3",
+      "name": "Kevin Piccolo",
+      "initials": "KP",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=KevinPiccolo"
+    },
+    {
+      "id": "p4",
+      "name": "Susan Parkins",
+      "initials": "SP",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=SusanParkins"
+    },
+    {
+      "id": "p5",
+      "name": "Rick Jamison",
+      "initials": "RJ",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=RickJamison"
+    },
+    {
+      "id": "p6",
+      "name": "Dave Gillerman",
+      "initials": "DG",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=DaveGillerman"
+    },
+    {
+      "id": "p7",
+      "name": "Farhan Hakimi",
+      "initials": "FH",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=FarhanHakimi"
+    },
+    {
+      "id": "p8",
+      "name": "Anh Nguyen",
+      "initials": "AN",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=AnhNguyen"
+    },
+    {
+      "id": "p9",
+      "name": "Brad Thompson",
+      "initials": "BT",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=BradThompson"
+    },
+    {
+      "id": "p10",
+      "name": "Thor Resemheimer",
+      "initials": "TR",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ThorResemheimer"
+    },
+    {
+      "id": "p11",
+      "name": "Christy Martin",
+      "initials": "CM",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ChristyMartin"
+    },
+    {
+      "id": "p12",
+      "name": "Tom Quang",
+      "initials": "TQ",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=TomQuang"
+    },
+    {
+      "id": "p13",
+      "name": "Marie LaBelle",
+      "initials": "ML",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=MarieLaBelle"
+    },
+    {
+      "id": "p14",
+      "name": "Maly Lee",
+      "initials": "ML",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=MalyLee"
+    },
+    {
+      "id": "p15",
+      "name": "Ahmad Daniel",
+      "initials": "AD",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=AhmadDaniel"
+    },
+    {
+      "id": "p16",
+      "name": "Mary Kirkland",
+      "initials": "MK",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=MaryKirkland"
+    },
+    {
+      "id": "p17",
+      "name": "Mike Sherlock",
+      "initials": "MS",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=MikeSherlock"
+    },
+    {
+      "id": "p18",
+      "name": "Scott Beam",
+      "initials": "SB",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ScottBeam"
+    },
+    {
+      "id": "p19",
+      "name": "Anna Basle",
+      "initials": "AB",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=AnnaBasle"
+    },
+    {
+      "id": "p20",
+      "name": "Emilie Smith",
+      "initials": "ES",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=EmilieSmith"
+    },
+    {
+      "id": "p21",
+      "name": "Nicholas Poe",
+      "initials": "NP",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=NicholasPoe"
+    },
+    {
+      "id": "p22",
+      "name": "Matt Cronkite",
+      "initials": "MC",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=MattCronkite"
+    },
+    {
+      "id": "p23",
+      "name": "Son Lee",
+      "initials": "SL",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=SonLee"
+    },
+    {
+      "id": "p24",
+      "name": "Darrell Bickford",
+      "initials": "DB",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=DarrellBickford"
+    },
+    {
+      "id": "p25",
+      "name": "Amanda Elam",
+      "initials": "AE",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=AmandaElam"
+    },
+    {
+      "id": "p26",
+      "name": "Vincent Forwards",
+      "initials": "VF",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=VincentForwards"
+    },
+    {
+      "id": "p27",
+      "name": "Justin Hagan",
+      "initials": "JH",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=JustinHagan"
+    },
+    {
+      "id": "p28",
+      "name": "Shaun Burke",
+      "initials": "SB",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ShaunBurke"
+    },
+    {
+      "id": "p29",
+      "name": "Jim Clover",
+      "initials": "JC",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=JimClover"
+    },
+    {
+      "id": "p30",
+      "name": "Marc Bowens",
+      "initials": "MB",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=MarcBowens"
+    },
+    {
+      "id": "p31",
+      "name": "Priya Nair",
+      "initials": "PN",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=PriyaNair"
+    },
+    {
+      "id": "p32",
+      "name": "Marcus Vance",
+      "initials": "MV",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=MarcusVance"
+    },
+    {
+      "id": "p33",
+      "name": "Siti Rahmah",
+      "initials": "SR",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=SitiRahmah"
+    }
+  ],
+  "timelineEvents": [
+    {
+      "eventId": "e001",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r1",
+      "occupantId": "p1",
+      "reportsToRoleId": null,
+      "description": "Baseline: Brett McQuail leads as President & CEO."
+    },
+    {
+      "eventId": "e002",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r2",
+      "occupantId": "p2",
+      "reportsToRoleId": "r1",
+      "description": "Baseline: Jeffrey Buson appointed as Vice President & COO."
+    },
+    {
+      "eventId": "e003",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r3",
+      "occupantId": "p3",
+      "reportsToRoleId": "r2",
+      "description": "Baseline: Kevin Piccolo leads Product & Design department."
+    },
+    {
+      "eventId": "e004",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r4",
+      "occupantId": "p4",
+      "reportsToRoleId": "r2",
+      "description": "Baseline: Susan Parkins manages Executive & People Operations."
+    },
+    {
+      "eventId": "e005",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r5",
+      "occupantId": "p5",
+      "reportsToRoleId": "r2",
+      "description": "Baseline: Rick Jamison directs Technology & Systems."
+    },
+    {
+      "eventId": "e006",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r6",
+      "occupantId": "p6",
+      "reportsToRoleId": "r2",
+      "description": "Baseline: Dave Gillerman directs Payments & Platform."
+    },
+    {
+      "eventId": "e007",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r7",
+      "occupantId": "p7",
+      "reportsToRoleId": "r2",
+      "description": "Baseline: Farhan Hakimi directs Merchant & Operations."
+    },
+    {
+      "eventId": "e008",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r8",
+      "occupantId": "p8",
+      "reportsToRoleId": "r3",
+      "description": "Baseline: Anh Nguyen as Associate Product Designer."
+    },
+    {
+      "eventId": "e009",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r9",
+      "occupantId": "p9",
+      "reportsToRoleId": "r3",
+      "description": "Baseline: Brad Thompson as Concept & Brand Designer."
+    },
+    {
+      "eventId": "e010",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r10",
+      "occupantId": "p10",
+      "reportsToRoleId": "r3",
+      "description": "Baseline: Thor Resemheimer as Senior UI/UX Designer."
+    },
+    {
+      "eventId": "e011",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r11",
+      "occupantId": "p11",
+      "reportsToRoleId": "r3",
+      "description": "Baseline: Christy Martin as Design Systems Specialist."
+    },
+    {
+      "eventId": "e012",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r12",
+      "occupantId": "p12",
+      "reportsToRoleId": "r3",
+      "description": "Baseline: Tom Quang as Associate Product Designer."
+    },
+    {
+      "eventId": "e013",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r13",
+      "occupantId": "p13",
+      "reportsToRoleId": "r3",
+      "description": "Baseline: Marie LaBelle as Visual & Creative Designer."
+    },
+    {
+      "eventId": "e014",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r14",
+      "occupantId": "p14",
+      "reportsToRoleId": "r4",
+      "description": "Baseline: Maly Lee as Executive Assistant to Leadership."
+    },
+    {
+      "eventId": "e015",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r15",
+      "occupantId": "p15",
+      "reportsToRoleId": "r4",
+      "description": "Baseline: Ahmad Daniel as Workplace Operations Associate."
+    },
+    {
+      "eventId": "e016",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r16",
+      "occupantId": "p16",
+      "reportsToRoleId": "r5",
+      "description": "Baseline: Mary Kirkland as Principal Software Architect."
+    },
+    {
+      "eventId": "e017",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r17",
+      "occupantId": "p17",
+      "reportsToRoleId": "r5",
+      "description": "Baseline: Mike Sherlock as IT & Infrastructure Manager."
+    },
+    {
+      "eventId": "e018",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r18",
+      "occupantId": "p18",
+      "reportsToRoleId": "r5",
+      "description": "Baseline: Scott Beam as Senior Backend Engineer."
+    },
+    {
+      "eventId": "e019",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r19",
+      "occupantId": "p19",
+      "reportsToRoleId": "r5",
+      "description": "Baseline: Anna Basle as Fullstack Platform Developer."
+    },
+    {
+      "eventId": "e020",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r20",
+      "occupantId": "p20",
+      "reportsToRoleId": "r5",
+      "description": "Baseline: Emilie Smith as Technical Documentation Lead."
+    },
+    {
+      "eventId": "e021",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r21",
+      "occupantId": "p21",
+      "reportsToRoleId": "r5",
+      "description": "Baseline: Nicholas Poe as Mobile Platform Engineer."
+    },
+    {
+      "eventId": "e022",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r22",
+      "occupantId": "p22",
+      "reportsToRoleId": "r6",
+      "description": "Baseline: Matt Cronkite as Senior Payments Solution Architect."
+    },
+    {
+      "eventId": "e023",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r23",
+      "occupantId": "p23",
+      "reportsToRoleId": "r6",
+      "description": "Baseline: Son Lee as Fintech Integration Engineer."
+    },
+    {
+      "eventId": "e024",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r24",
+      "occupantId": "p24",
+      "reportsToRoleId": "r6",
+      "description": "Baseline: Darrell Bickford as Payment Operations Lead."
+    },
+    {
+      "eventId": "e025",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r25",
+      "occupantId": "p25",
+      "reportsToRoleId": "r6",
+      "description": "Baseline: Amanda Elam as Settlement & Reconciliation Specialist."
+    },
+    {
+      "eventId": "e026",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r26",
+      "occupantId": "p26",
+      "reportsToRoleId": "r6",
+      "description": "Baseline: Vincent Forwards as Associate Solutions Specialist."
+    },
+    {
+      "eventId": "e027",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r27",
+      "occupantId": "p27",
+      "reportsToRoleId": "r6",
+      "description": "Baseline: Justin Hagan as Wallet Platform Engineer."
+    },
+    {
+      "eventId": "e028",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r28",
+      "occupantId": "p28",
+      "reportsToRoleId": "r7",
+      "description": "Baseline: Shaun Burke as Merchant Acquisition Lead."
+    },
+    {
+      "eventId": "e029",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r29",
+      "occupantId": "p29",
+      "reportsToRoleId": "r7",
+      "description": "Baseline: Jim Clover as Partner Operations Specialist."
+    },
+    {
+      "eventId": "e030",
+      "timestamp": "2024-01-01",
+      "type": "INITIAL_STATE",
+      "roleId": "r30",
+      "occupantId": "p30",
+      "reportsToRoleId": "r7",
+      "description": "Baseline: Marc Bowens as Field Operations Coordinator."
+    },
+    {
+      "eventId": "e031",
+      "timestamp": "2024-06-01",
+      "type": "PERSON_PROMOTION",
+      "roleId": "r8",
+      "occupantId": "p31",
+      "reportsToRoleId": "r3",
+      "description": "Priya Nair is promoted to Lead Product Designer under Product & Design."
+    },
+    {
+      "eventId": "e032",
+      "timestamp": "2024-09-15",
+      "type": "DEPARTMENT_TRANSFER",
+      "roleId": "r22",
+      "occupantId": "p32",
+      "reportsToRoleId": "r6",
+      "description": "Marcus Vance transferred to Payments & Platform as Senior Payments Solution Architect."
+    },
+    {
+      "eventId": "e033",
+      "timestamp": "2025-01-15",
+      "type": "ROLE_REDESIGNATION",
+      "roleId": "r5",
+      "occupantId": "p5",
+      "reportsToRoleId": "r2",
+      "description": "Rick Jamison redesignated to Chief Technology Officer / Director of Systems."
+    },
+    {
+      "eventId": "e034",
+      "timestamp": "2025-04-01",
+      "type": "EMPLOYEE_JOINED",
+      "roleId": "r29",
+      "occupantId": "p33",
+      "reportsToRoleId": "r7",
+      "description": "Siti Rahmah onboarded as Partner Operations Specialist under Merchant & Operations."
+    },
+    {
+      "eventId": "e035",
+      "timestamp": "2025-08-15",
+      "type": "PERSON_PROMOTION",
+      "roleId": "r10",
+      "occupantId": "p10",
+      "reportsToRoleId": "r3",
+      "description": "Thor Resemheimer recognized as Senior Principal UI/UX Architect."
+    },
+    {
+      "eventId": "e036",
+      "timestamp": "2026-01-10",
+      "type": "ROLE_SPLIT",
+      "roleId": "r28",
+      "occupantId": "p28",
+      "reportsToRoleId": "r7",
+      "description": "Merchant division divided into Enterprise & SMB Acquisition squads."
+    },
+    {
+      "eventId": "e037",
+      "timestamp": "2026-05-18",
+      "type": "REPORTING_LINE_CHANGED",
+      "roleId": "r21",
+      "occupantId": "p21",
+      "reportsToRoleId": "r5",
+      "description": "Mobile Platform squad synchronized with core engineering framework."
+    }
+  ]
+}

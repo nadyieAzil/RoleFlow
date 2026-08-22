@@ -1,0 +1,29 @@
+{
+  "name": "roleflow-core",
+  "version": "1.0.0",
+  "description": "Core business logic, event-sourcing engine, and data models for RoleFlow",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.11.3",
+    "dagre": "^0.8.5",
+    "framer-motion": "^13.1.1",
+    "lucide-react": "^1.33.0",
+    "papaparse": "^5.6.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/dagre": "^0.7.52",
+    "@types/papaparse": "^5.3.15",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.0"
+  }
+}
+
