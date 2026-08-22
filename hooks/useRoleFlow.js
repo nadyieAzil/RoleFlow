@@ -21,7 +21,7 @@ const STORAGE_KEY = 'roleflow_dataset_persistent_v3';
  * - Ingesting new structured / AI-extracted HR event deltas
  * - Ingesting CSV records
  */
-export function useRoleFlow(initialData = initialMockEventsData, defaultDate = '2024-06-01') {
+export function useRoleFlow(initialData = initialMockEventsData) {
   // Initialize from LocalStorage or default initialData
   const [dataset, setDataset] = useState(() => {
     try {
@@ -47,7 +47,12 @@ export function useRoleFlow(initialData = initialMockEventsData, defaultDate = '
     }
   }, [dataset]);
 
-  const [currentDate, setCurrentDate] = useState(defaultDate);
+  // Initialize to the first real date in the dataset so indexOf() never returns -1
+  const [currentDate, setCurrentDate] = useState(() => {
+    const events = (initialData?.timelineEvents || []);
+    const dates = Array.from(new Set(events.map((e) => e.timestamp))).sort();
+    return dates[0] || '2024-01-01';
+  });
   const [selectedNodeId, setSelectedNodeId] = useState('r1');
   const [highlightedNodeId, setHighlightedNodeId] = useState(null);
   const [highlightedPersonId, setHighlightedPersonId] = useState(null);
@@ -234,13 +239,16 @@ export function useRoleFlow(initialData = initialMockEventsData, defaultDate = '
   const resetToDefaultDataset = useCallback(() => {
     localStorage.removeItem(STORAGE_KEY);
     setDataset(initialMockEventsData);
-    setCurrentDate('2024-06-01');
+    const firstDate = (initialMockEventsData?.timelineEvents || [])
+      .map((e) => e.timestamp).sort()[0] || '2024-01-01';
+    setCurrentDate(firstDate);
     setSelectedNodeId('r1');
     setSelectedDepartment('ALL');
   }, []);
 
   // 12. Timeline Step Navigation
-  const currentDateIndex = availableDates.indexOf(currentDate);
+  // Guard: if currentDate somehow isn't in the list, clamp to 0
+  const currentDateIndex = Math.max(0, availableDates.indexOf(currentDate));
   const goToNextDate = useCallback(() => {
     if (currentDateIndex < availableDates.length - 1) {
       setCurrentDate(availableDates[currentDateIndex + 1]);
